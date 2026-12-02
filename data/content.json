@@ -1,0 +1,170 @@
+{
+  "site": {
+    "name": "Anurag Rajkumar Tiwari",
+    "title": "Anurag Tiwari | Full Stack & Cloud Developer Portfolio",
+    "description": "Portfolio of Anurag Rajkumar Tiwari: full stack (MERN) and cloud/network/security developer open to jobs, internships and freelance work.",
+    "url": "https://YOUR-SITE.pages.dev",
+    "themeColor": "#0B0A14"
+  },
+  "hero": {
+    "badge": "Open to work",
+    "greeting": "Hi, I'm",
+    "roles": [
+      "Full Stack Developer",
+      "Cloud & Network Enthusiast",
+      "Security-minded Builder",
+      "Python & Data Problem Solver"
+    ],
+    "intro": "TODO: Write a two-line introduction about what you build and what you are looking for."
+  },
+  "links": {
+    "github": "https://github.com/YOUR-USERNAME",
+    "linkedin": "https://www.linkedin.com/in/YOUR-PROFILE"
+  },
+  "resume": {
+    "file": "resume.pdf",
+    "label": "Download Resume"
+  },
+  "about": {
+    "photo": "photo.svg",
+    "photoAlt": "Portrait placeholder of Anurag Rajkumar Tiwari",
+    "paragraphs": [
+      "TODO: Replace with a short story about who you are, what you enjoy building, and the kind of roles you want.",
+      "TODO: Add one sentence about how you work (for example: you care about clean code, security and finishing things properly)."
+    ],
+    "education": [
+      {
+        "degree": "B.E. Computer Science",
+        "school": "Mumbai University",
+        "years": "2023 - 2027"
+      }
+    ]
+  },
+  "skills": [
+    {
+      "group": "Full Stack / Web",
+      "lead": true,
+      "items": ["MongoDB", "Express.js", "React", "Node.js", "JavaScript", "Django", "HTML & CSS", "REST APIs"]
+    },
+    {
+      "group": "Cloud / Network / Security",
+      "lead": true,
+      "items": ["AWS", "Networking", "Linux", "TODO: add security skills you can defend in an interview"]
+    },
+    {
+      "group": "Python / Data",
+      "lead": false,
+      "items": ["Python", "SQL", "Power BI", "Data analytics"]
+    },
+    {
+      "group": "AI / ML",
+      "lead": false,
+      "items": ["YOLO", "Image annotation", "Labelled-data pipelines", "Python automation scripts"]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-one",
+      "title": "TODO: Full stack project name",
+      "summary": "TODO: One-sentence summary of your best full stack project.",
+      "tags": ["React", "Node.js", "MongoDB"],
+      "problem": "TODO: What problem did this project solve?",
+      "role": "TODO: What exactly did you build or own?",
+      "tech": "TODO: Technologies used and why.",
+      "challenges": "TODO: The hardest problem you hit and how you solved it.",
+      "result": "TODO: The outcome, with numbers if you have them.",
+      "links": [
+        { "label": "GitHub", "url": "https://github.com/YOUR-USERNAME/REPO" }
+      ]
+    },
+    {
+      "id": "project-two",
+      "title": "TODO: Cloud / network / security project name",
+      "summary": "TODO: One-sentence summary of your best cloud, network or security project.",
+      "tags": ["AWS", "Linux"],
+      "problem": "TODO: What problem did this project solve?",
+      "role": "TODO: What exactly did you build or own?",
+      "tech": "TODO: Technologies used and why.",
+      "challenges": "TODO: The hardest problem you hit and how you solved it.",
+      "result": "TODO: The outcome.",
+      "links": []
+    },
+    {
+      "id": "project-three",
+      "title": "TODO: Python / data / AI project name",
+      "summary": "TODO: One-sentence summary (for example one of your Power BI dashboards or the labelled-data pipeline).",
+      "tags": ["Python", "Power BI"],
+      "problem": "TODO: What problem did this project solve?",
+      "role": "TODO: What exactly did you build or own?",
+      "tech": "TODO: Technologies used and why.",
+      "challenges": "TODO: The hardest problem you hit and how you solved it.",
+      "result": "TODO: The outcome.",
+      "links": []
+    }
+  ],
+  "experience": [
+    {
+      "role": "AI Engineer Intern",
+      "org": "TODO: Company name",
+      "period": "TODO: dates",
+      "points": [
+        "Annotated images and generated labelled data for computer vision work.",
+        "Trained a YOLO model to auto-annotate images.",
+        "Wrote Python scripts to rename, sort, split and clean labelled files, removing duplicates, empty files and images with no matching label."
+      ]
+    },
+    {
+      "role": "Python / Data Analytics Intern",
+      "org": "TODO: Company name",
+      "period": "TODO: dates",
+      "points": ["TODO: Describe what you did and the result."]
+    },
+    {
+      "role": "Freelance Django Developer",
+      "org": "Self-employed",
+      "period": "TODO: dates",
+      "points": ["TODO: Describe the project, without sharing private client details."]
+    }
+  ],
+  "domains": [
+    {
+      "title": "Full Stack Development",
+      "text": "Responsive web apps with React, Node.js and MongoDB, or Django.",
+      "freelance": true
+    },
+    {
+      "title": "Cloud & Network",
+      "text": "Cloud basics on AWS, Linux and networking fundamentals.",
+      "freelance": false
+    },
+    {
+      "title": "Python & Data Analytics",
+      "text": "Data cleaning, SQL and Power BI dashboards.",
+      "freelance": true
+    },
+    {
+      "title": "AI / ML Support",
+      "text": "Image annotation, labelled-data pipelines and YOLO-based auto-annotation.",
+      "freelance": false
+    }
+  ],
+  "services": {
+    "heading": "Open for freelance",
+    "text": "TODO: Describe the freelance work you take on, your availability and how to start (use the contact form below)."
+  },
+  "certificates": [
+    { "title": "Data Analyst", "issuer": "SmartByte", "url": "" },
+    { "title": "Python", "issuer": "SmartByte", "url": "" },
+    { "title": "Web Development", "issuer": "SmartByte", "url": "" },
+    { "title": "Internship Certificate", "issuer": "Imarticus", "url": "" },
+    { "title": "App Development", "issuer": "TechnoHacks", "url": "" },
+    { "title": "Cloud Computing", "issuer": "TechnoHacks", "url": "" },
+    { "title": "Networking & Linux", "issuer": "TechnoHacks", "url": "" }
+  ],
+  "contact": {
+    "formId": "REPLACE_WITH_FORMSUBMIT_RANDOM_STRING",
+    "heading": "Let's talk",
+    "text": "Send a message about a job, internship or freelance project. I reply by email.",
+    "privacy": "Your name, email and message are sent through FormSubmit (formsubmit.co) to my inbox and used only to reply to you."
+  }
+}
