@@ -1,0 +1,203 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake
+% % License : MIT
+%------------------------
+
+\documentclass[a4paper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Anurag Rajkumar Tiwari} \\ \vspace{1pt}
+    \small \href{mailto:anuragtiwari.dev1@gmail.com}{\underline{anuragtiwari.dev1@gmail.com}} $|$
+    \href{https://linkedin.com/in/anuragtiwari-dev}{\underline{linkedin.com/in/anuragtiwari-dev}} $|$
+    \href{https://github.com/anurag123-at}{\underline{github.com/anurag123-at}}
+\end{center}
+
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Terna Engineering College, Navi Mumbai}{CGPA: 9.01/10 (till 6th Sem)}
+      {B.E. Computer Science, Minor in Cyber Security (Mumbai University)}{Aug. 2023 -- May 2027}
+    \resumeSubheading
+      {Ramniranjan Jhunjhunwala College, Vikhroli}{Percentage: 85\%}
+      {Higher Secondary (HSC), Science (PCMB)}{Mar. 2023}
+    \resumeSubheading
+      {Maharashtra State Board}{Percentage: 91\%}
+      {Secondary School Certificate (SSC)}{2021}
+  \resumeSubHeadingListEnd
+
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Freelance Web Developer}{}
+      {Independent Client Project}{}
+      \resumeItemListStart
+        \resumeItem{Delivered, deployed and maintained a client website with Django, HTML and CSS, including server-side rendering, forms and an admin panel}
+        \resumeItem{Supported 1,000+ records during testing and 300+ after deployment}
+      \resumeItemListEnd
+    \resumeSubheading
+      {AI Engineer Intern}{Oct. 2026 -- Present}
+      {CMS}{Ghansoli, Navi Mumbai}
+      \resumeItemListStart
+        \resumeItem{Annotated images and created labelled datasets for computer-vision model training}
+        \resumeItem{Trained a YOLO model to auto-annotate new data and wrote Python scripts to rename, sort and split labelled files, removing duplicates, empty files and images with no matching label}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Data Analytics Intern}{3 months}
+      {Imarticus Learning}{Remote}
+      \resumeItemListStart
+        \resumeItem{Cleaned, validated and analysed 100,000+ records using Python, Pandas, SQL and Power BI}
+        \resumeItem{Performed ETL and built dashboards that surfaced business-intelligence insights}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Python Trainee}{8 months}
+      {Smartbyte Education}{Remote}
+      \resumeItemListStart
+        \resumeItem{Completed hands-on training in core Python programming, problem solving and scripting}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\section{Projects}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading
+      {\textbf{Quiz Application} $|$ \emph{React, Node.js, Express, MongoDB, JWT, Postman}}{}
+      \resumeItemListStart
+        \resumeItem{Designed and tested REST APIs for authentication, quiz delivery, score tracking and result analysis}
+        \resumeItem{Optimised database queries and implemented secure login with role-based authorisation using JWT}
+      \resumeItemListEnd
+    \resumeProjectHeading
+      {\textbf{Educational Classes Website (Freelance)} $|$ \emph{Django, HTML, CSS}}{}
+      \resumeItemListStart
+        \resumeItem{Delivered, deployed and maintained a production-ready client website with forms and an admin panel}
+      \resumeItemListEnd
+    \resumeProjectHeading
+      {\textbf{Web and API Test Automation Framework} $|$ \emph{Python, Playwright, Pytest, Postman, OpenAPI, GitHub Actions}}{}
+      \resumeItemListStart
+        \resumeItem{Built a reusable OOP framework (Page Object Model) for end-to-end web tests and REST API validation}
+        \resumeItem{Generated API test collections from OpenAPI specifications and ran the full suite automatically in CI}
+      \resumeItemListEnd
+    \resumeProjectHeading
+      {\textbf{LLM Response Evaluation Suite (RAG Q\&A Assistant)} $|$ \emph{Python, Pytest, DeepEval, Ragas, GitHub Actions}}{}
+      \resumeItemListStart
+        \resumeItem{Automated scoring of answers for accuracy, groundedness and relevance against a versioned golden dataset}
+        \resumeItem{Enforced score thresholds in CI on every commit, with prompt-injection and PII-leakage test cases}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages and Scripting}{: JavaScript (ES6+), Python, Bash, Shell} \\
+     \textbf{Frontend and Backend}{: React.js, Node.js, Express.js, Django, HTML5, CSS3, REST APIs, JWT Authentication} \\
+     \textbf{Databases}{: MongoDB, MySQL, PostgreSQL} \\
+     \textbf{Testing and Developer Tools}{: Pytest, Playwright, Postman, OpenAPI, Git, GitHub, GitHub Actions, Jira, Linux} \\
+     \textbf{Cloud and Other}{: AWS (EC2, Security Groups, IAM, S3, Load Balancer, Route 53), Docker, Jenkins, Azure and GCP basics}
+    }}
+ \end{itemize}
+
+\section{Certifications}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     Full Stack Web Development (MERN): React, Node.js, Express, MongoDB; Version Control and API Development: Git, REST APIs; AMCAT Employability Assessment: employable for Software Engineer, IT Services (Oct. 2026)
+    }}
+ \end{itemize}
+
+\end{document}

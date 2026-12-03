@@ -60,9 +60,9 @@ warnIfPlaceholder('contact.formId', c.contact.formId);
 c.about.paragraphs.forEach((p, i) => warnIfPlaceholder(`about.paragraphs[${i}]`, p));
 c.skills.forEach((g) => g.items.forEach((it) => warnIfPlaceholder(`skills/${g.group}`, it)));
 c.projects.forEach((p) => {
-  ['title', 'summary', 'problem', 'role', 'tech', 'challenges', 'result'].forEach((k) =>
-    warnIfPlaceholder(`projects/${p.id}.${k}`, p[k])
-  );
+  warnIfPlaceholder(`projects/${p.id}.title`, p.title);
+  warnIfPlaceholder(`projects/${p.id}.summary`, p.summary);
+  (p.sections || []).forEach((sec) => warnIfPlaceholder(`projects/${p.id}.${sec.label}`, sec.text));
   (p.links || []).forEach((l) => warnIfPlaceholder(`projects/${p.id} link`, l.url));
 });
 c.experience.forEach((e, i) => {
@@ -233,11 +233,10 @@ const dialogHtml = c.projects
         <h2 id="case-${esc(p.id)}-title">${esc(p.title)}</h2>
         <ul class="chips small">${p.tags.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>
         <dl class="case">
-          <dt>Problem</dt><dd>${esc(p.problem)}</dd>
-          <dt>My role</dt><dd>${esc(p.role)}</dd>
-          <dt>Tech</dt><dd>${esc(p.tech)}</dd>
-          <dt>Challenges</dt><dd>${esc(p.challenges)}</dd>
-          <dt>Result</dt><dd>${esc(p.result)}</dd>
+          ${(p.sections || [])
+            .filter((sec) => sec && sec.label && sec.text)
+            .map((sec) => `<dt>${esc(sec.label)}</dt><dd>${esc(sec.text)}</dd>`)
+            .join('\n          ')}
         </dl>
         ${(p.links || [])
           .map((l) => ({ label: l.label, url: safeUrl(l.url) }))

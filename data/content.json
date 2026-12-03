@@ -2,7 +2,7 @@
   "site": {
     "name": "Anurag Rajkumar Tiwari",
     "title": "Anurag Tiwari | Full Stack & Cloud Developer Portfolio",
-    "description": "Portfolio of Anurag Rajkumar Tiwari: full stack (MERN) and cloud/network/security developer open to jobs, internships and freelance work.",
+    "description": "Portfolio of Anurag Rajkumar Tiwari: full stack (MERN, Django) and cloud/network/security developer open to jobs, internships and freelance work.",
     "url": "https://YOUR-SITE.pages.dev",
     "themeColor": "#0B0A14"
   },
@@ -15,11 +15,11 @@
       "Security-minded Builder",
       "Python & Data Problem Solver"
     ],
-    "intro": "TODO: Write a two-line introduction about what you build and what you are looking for."
+    "intro": "Final-year Computer Science student and AI Engineer Intern. I build full stack web apps, cloud security tools and Python data projects, and I am looking for a job, internship or freelance project."
   },
   "links": {
-    "github": "https://github.com/YOUR-USERNAME",
-    "linkedin": "https://www.linkedin.com/in/YOUR-PROFILE"
+    "github": "https://github.com/anurag123-at",
+    "linkedin": "https://www.linkedin.com/in/anuragtiwari-dev"
   },
   "resume": {
     "file": "resume.pdf",
@@ -29,14 +29,24 @@
     "photo": "photo.svg",
     "photoAlt": "Portrait placeholder of Anurag Rajkumar Tiwari",
     "paragraphs": [
-      "TODO: Replace with a short story about who you are, what you enjoy building, and the kind of roles you want.",
-      "TODO: Add one sentence about how you work (for example: you care about clean code, security and finishing things properly)."
+      "I am a final-year B.E. Computer Science student at Terna Engineering College (Mumbai University) with a minor in Cyber Security. I currently work as an AI Engineer Intern at CMS, where I annotate images, create labelled datasets and train a YOLO model to speed up annotation.",
+      "Before that I completed data analytics and networking internships, trained in Python, and delivered a freelance Django website for a client. My projects cover full stack apps, test automation, LLM evaluation and cloud penetration testing."
     ],
     "education": [
       {
-        "degree": "B.E. Computer Science",
-        "school": "Mumbai University",
+        "degree": "B.E. Computer Science, Minor in Cyber Security",
+        "school": "Terna Engineering College, Mumbai University | CGPA 9.01/10 (till 6th Sem)",
         "years": "2023 - 2027"
+      },
+      {
+        "degree": "Higher Secondary (HSC), Science (PCMB)",
+        "school": "Ramniranjan Jhunjhunwala College, Vikhroli | 85%",
+        "years": "2023"
+      },
+      {
+        "degree": "Secondary School Certificate (SSC)",
+        "school": "Maharashtra State Board | 91%",
+        "years": "2021"
       }
     ]
   },
@@ -44,113 +54,207 @@
     {
       "group": "Full Stack / Web",
       "lead": true,
-      "items": ["MongoDB", "Express.js", "React", "Node.js", "JavaScript", "Django", "HTML & CSS", "REST APIs"]
+      "items": ["React.js", "Node.js", "Express.js", "Django", "JavaScript (ES6+)", "HTML5 & CSS3", "REST APIs", "JWT", "MongoDB", "MySQL", "PostgreSQL"]
     },
     {
       "group": "Cloud / Network / Security",
       "lead": true,
-      "items": ["AWS", "Networking", "Linux", "TODO: add security skills you can defend in an interview"]
+      "items": ["AWS (EC2, Security Groups, IAM, S3)", "Linux", "Kali Linux", "Nmap", "Wireshark", "Burp Suite", "Metasploit", "OWASP ZAP", "Nessus", "TCP/IP", "DNS & DHCP", "Subnetting"]
     },
     {
       "group": "Python / Data",
       "lead": false,
-      "items": ["Python", "SQL", "Power BI", "Data analytics"]
+      "items": ["Python", "SQL", "Pandas", "NumPy", "Matplotlib", "Seaborn", "Power BI", "ETL", "Data cleaning"]
     },
     {
       "group": "AI / ML",
       "lead": false,
-      "items": ["YOLO", "Image annotation", "Labelled-data pipelines", "Python automation scripts"]
+      "items": ["YOLO", "Computer vision", "Image annotation", "LLM & RAG concepts", "DeepEval", "Ragas"]
+    },
+    {
+      "group": "Testing & Tools",
+      "lead": false,
+      "items": ["Pytest", "Playwright", "Postman", "OpenAPI", "Git", "GitHub", "GitHub Actions", "Docker", "Jenkins", "Jira"]
     }
   ],
   "projects": [
     {
-      "id": "project-one",
-      "title": "TODO: Full stack project name",
-      "summary": "TODO: One-sentence summary of your best full stack project.",
-      "tags": ["React", "Node.js", "MongoDB"],
-      "problem": "TODO: What problem did this project solve?",
-      "role": "TODO: What exactly did you build or own?",
-      "tech": "TODO: Technologies used and why.",
-      "challenges": "TODO: The hardest problem you hit and how you solved it.",
-      "result": "TODO: The outcome, with numbers if you have them.",
-      "links": [
-        { "label": "GitHub", "url": "https://github.com/YOUR-USERNAME/REPO" }
-      ]
-    },
-    {
-      "id": "project-two",
-      "title": "TODO: Cloud / network / security project name",
-      "summary": "TODO: One-sentence summary of your best cloud, network or security project.",
-      "tags": ["AWS", "Linux"],
-      "problem": "TODO: What problem did this project solve?",
-      "role": "TODO: What exactly did you build or own?",
-      "tech": "TODO: Technologies used and why.",
-      "challenges": "TODO: The hardest problem you hit and how you solved it.",
-      "result": "TODO: The outcome.",
+      "id": "quiz-application",
+      "title": "Quiz Application",
+      "summary": "A full stack quiz app with secure login, quiz delivery, score tracking and result analysis.",
+      "tags": ["React", "Node.js", "Express", "MongoDB", "JWT"],
+      "sections": [
+        { "label": "What it is", "text": "A MERN stack quiz application with user accounts, quizzes, scores and results." },
+        { "label": "What I did", "text": "Designed and tested REST APIs for authentication, quiz delivery, score tracking and result analysis." },
+        { "label": "Highlights", "text": "Optimised database queries and implemented secure login with role-based authorisation using JWT." },
+        { "label": "Tech", "text": "React, Node.js, Express, MongoDB, JWT, Postman." }
+      ],
       "links": []
     },
     {
-      "id": "project-three",
-      "title": "TODO: Python / data / AI project name",
-      "summary": "TODO: One-sentence summary (for example one of your Power BI dashboards or the labelled-data pipeline).",
-      "tags": ["Python", "Power BI"],
-      "problem": "TODO: What problem did this project solve?",
-      "role": "TODO: What exactly did you build or own?",
-      "tech": "TODO: Technologies used and why.",
-      "challenges": "TODO: The hardest problem you hit and how you solved it.",
-      "result": "TODO: The outcome.",
+      "id": "educational-classes-website",
+      "title": "Educational Classes Website (Freelance)",
+      "summary": "A production-ready client website with forms and an admin panel, deployed and maintained for a real client.",
+      "tags": ["Django", "HTML", "CSS"],
+      "sections": [
+        { "label": "What it is", "text": "A freelance website built for an educational classes client." },
+        { "label": "What I did", "text": "Delivered, deployed and maintained the site, including server-side rendering, forms and an admin panel." },
+        { "label": "Highlights", "text": "Supported 1,000+ records during testing and 300+ after deployment." },
+        { "label": "Tech", "text": "Django, HTML, CSS." }
+      ],
+      "links": []
+    },
+    {
+      "id": "web-api-test-automation-framework",
+      "title": "Web and API Test Automation Framework",
+      "summary": "A reusable Python framework for end-to-end web tests and REST API validation, run automatically in CI.",
+      "tags": ["Python", "Playwright", "Pytest", "OpenAPI", "GitHub Actions"],
+      "sections": [
+        { "label": "What it is", "text": "An object-oriented test framework for web and API testing." },
+        { "label": "What I did", "text": "Built it with the Page Object Model for end-to-end web tests and REST API validation." },
+        { "label": "Highlights", "text": "Generated API test collections from OpenAPI specifications and ran the full suite automatically in CI." },
+        { "label": "Tech", "text": "Python, Playwright, Pytest, Postman, OpenAPI, GitHub Actions." }
+      ],
+      "links": []
+    },
+    {
+      "id": "ai-cloud-penetration-testing-framework",
+      "title": "AI-Based Cloud Penetration Testing Framework",
+      "summary": "A framework that tests a deliberately vulnerable cloud web app and produces automated security reports.",
+      "tags": ["AWS EC2", "Python", "Nmap", "Kali Linux"],
+      "sections": [
+        { "label": "What it is", "text": "A security testing framework run against a deliberately vulnerable web app hosted on AWS EC2." },
+        { "label": "What I did", "text": "Tested the app for SSRF, scanning issues and IAM credential exposure using Nmap and Python." },
+        { "label": "Highlights", "text": "Generated automated reports with attack classification, risk scores, severity levels and remediation steps." },
+        { "label": "Tech", "text": "AWS EC2, Python, Nmap, Kali Linux." }
+      ],
+      "links": []
+    },
+    {
+      "id": "virtualized-penetration-testing-lab",
+      "title": "Virtualized Penetration Testing Lab",
+      "summary": "An isolated home lab for practising web application security testing safely.",
+      "tags": ["Kali Linux", "DVWS", "Windows 10", "Metasploit"],
+      "sections": [
+        { "label": "What it is", "text": "A virtual lab used only for legal security practice." },
+        { "label": "What I did", "text": "Set up Kali Linux as the attacker, DVWS as the vulnerable web app and Windows 10 as the target." },
+        { "label": "Highlights", "text": "Practised web application security testing and used Metasploit to gain remote command-line access inside the lab." },
+        { "label": "Tech", "text": "Kali Linux, DVWS, Windows 10, Metasploit." }
+      ],
+      "links": []
+    },
+    {
+      "id": "llm-response-evaluation-suite",
+      "title": "LLM Response Evaluation Suite",
+      "summary": "Automated scoring of a RAG Q&A assistant's answers, with quality checks on every commit.",
+      "tags": ["Python", "Pytest", "DeepEval", "Ragas", "GitHub Actions"],
+      "sections": [
+        { "label": "What it is", "text": "An evaluation suite for a RAG question-answering assistant." },
+        { "label": "What I did", "text": "Automated scoring of answers for accuracy, groundedness and relevance against a versioned golden dataset." },
+        { "label": "Highlights", "text": "Enforced score thresholds in CI on every commit, with prompt-injection and PII-leakage test cases." },
+        { "label": "Tech", "text": "Python, Pytest, DeepEval, Ragas, GitHub Actions." }
+      ],
+      "links": []
+    },
+    {
+      "id": "credit-card-customer-analysis",
+      "title": "Credit Card Customer Analysis",
+      "summary": "Analysis of credit card transactions to uncover customer spending patterns.",
+      "tags": ["Python", "SQL", "Pandas", "Seaborn"],
+      "sections": [
+        { "label": "What it is", "text": "A data analysis project on credit card transaction data." },
+        { "label": "What I did", "text": "Cleaned and analysed the data using Python and SQL to uncover customer spending patterns." },
+        { "label": "Highlights", "text": "Performed exploratory data analysis and visualisation to generate business insights." },
+        { "label": "Tech", "text": "Python, SQL, Pandas, Matplotlib, Seaborn." }
+      ],
+      "links": []
+    },
+    {
+      "id": "kidney-disease-data-analysis",
+      "title": "Kidney Disease Data Analysis",
+      "summary": "Exploratory analysis of a healthcare dataset to find key disease-related trends.",
+      "tags": ["Python", "Pandas", "NumPy", "Matplotlib"],
+      "sections": [
+        { "label": "What it is", "text": "A data analysis project on a kidney disease dataset." },
+        { "label": "What I did", "text": "Cleaned the data and explored it using Python, Pandas and NumPy." },
+        { "label": "Highlights", "text": "Built visualisations with Matplotlib and Seaborn to identify key disease-related trends." },
+        { "label": "Tech", "text": "Python, Pandas, NumPy, Matplotlib, Seaborn." }
+      ],
       "links": []
     }
   ],
   "experience": [
     {
       "role": "AI Engineer Intern",
-      "org": "TODO: Company name",
-      "period": "TODO: dates",
+      "org": "CMS, Ghansoli, Navi Mumbai",
+      "period": "Oct 2026 - Present",
       "points": [
-        "Annotated images and generated labelled data for computer vision work.",
-        "Trained a YOLO model to auto-annotate images.",
-        "Wrote Python scripts to rename, sort, split and clean labelled files, removing duplicates, empty files and images with no matching label."
+        "Annotated images and created labelled datasets for computer-vision model training.",
+        "Trained a YOLO model to auto-annotate new data.",
+        "Wrote Python scripts to rename, sort and split labelled files, removing duplicates, empty files and images with no matching label."
       ]
     },
     {
-      "role": "Python / Data Analytics Intern",
-      "org": "TODO: Company name",
-      "period": "TODO: dates",
-      "points": ["TODO: Describe what you did and the result."]
+      "role": "Data Analytics Intern (with networking training)",
+      "org": "TechnoHacks Solutions, Pune",
+      "period": "Jan 2026 - Feb 2026",
+      "points": [
+        "Cleaned and analysed datasets using Pandas, NumPy, Matplotlib and Seaborn, and completed 10+ practice projects covering SQL, ETL and report creation.",
+        "Practised network diagnostics with Ping and Nmap and traffic analysis with Wireshark."
+      ]
     },
     {
-      "role": "Freelance Django Developer",
-      "org": "Self-employed",
-      "period": "TODO: dates",
-      "points": ["TODO: Describe the project, without sharing private client details."]
+      "role": "Data Analytics Intern",
+      "org": "Imarticus Learning (Remote)",
+      "period": "3 months",
+      "points": [
+        "Cleaned, validated and analysed 100,000+ records using Python, Pandas, SQL and Power BI.",
+        "Performed ETL and built dashboards that surfaced business-intelligence insights."
+      ]
+    },
+    {
+      "role": "Python Trainee",
+      "org": "Smartbyte Education (Remote)",
+      "period": "8 months",
+      "points": ["Completed hands-on training in core Python programming, problem solving and scripting."]
+    },
+    {
+      "role": "Freelance Web Developer",
+      "org": "Independent client project",
+      "period": "Freelance",
+      "points": ["Delivered, deployed and maintained a Django website for an educational classes client."]
     }
   ],
   "domains": [
     {
       "title": "Full Stack Development",
-      "text": "Responsive web apps with React, Node.js and MongoDB, or Django.",
+      "text": "Web apps with React, Node.js, Express and MongoDB, or Django.",
       "freelance": true
     },
     {
-      "title": "Cloud & Network",
-      "text": "Cloud basics on AWS, Linux and networking fundamentals.",
+      "title": "Cloud, Network & Security",
+      "text": "AWS basics, Linux, networking fundamentals and penetration testing practice.",
       "freelance": false
     },
     {
       "title": "Python & Data Analytics",
-      "text": "Data cleaning, SQL and Power BI dashboards.",
+      "text": "Data cleaning, SQL, ETL and Power BI dashboards.",
       "freelance": true
     },
     {
       "title": "AI / ML Support",
       "text": "Image annotation, labelled-data pipelines and YOLO-based auto-annotation.",
       "freelance": false
+    },
+    {
+      "title": "Test Automation",
+      "text": "Python, Playwright and Pytest suites for web and API testing, with LLM evaluation.",
+      "freelance": false
     }
   ],
   "services": {
     "heading": "Open for freelance",
-    "text": "TODO: Describe the freelance work you take on, your availability and how to start (use the contact form below)."
+    "text": "I take on freelance web projects such as business and education websites built with Django or the MERN stack. Send me a message with what you need."
   },
   "certificates": [
     { "title": "Data Analyst", "issuer": "SmartByte", "url": "" },
@@ -159,7 +263,9 @@
     { "title": "Internship Certificate", "issuer": "Imarticus", "url": "" },
     { "title": "App Development", "issuer": "TechnoHacks", "url": "" },
     { "title": "Cloud Computing", "issuer": "TechnoHacks", "url": "" },
-    { "title": "Networking & Linux", "issuer": "TechnoHacks", "url": "" }
+    { "title": "Networking & Linux", "issuer": "TechnoHacks", "url": "" },
+    { "title": "Full Stack Web Development (MERN)", "issuer": "Online course", "url": "" },
+    { "title": "AMCAT Employability Assessment", "issuer": "AMCAT, Oct 2026", "url": "" }
   ],
   "contact": {
     "formId": "REPLACE_WITH_FORMSUBMIT_RANDOM_STRING",

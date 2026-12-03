@@ -178,7 +178,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .project-card .btn { align-self: flex-start; margin-top: auto; }
 .shot { aspect-ratio: 16 / 9; border-radius: 12px; display: grid; place-items: center; background: linear-gradient(135deg, var(--glow), var(--glow-2)), var(--bg); border: 1px solid var(--border); }
 .shot span { font: 700 2.6rem var(--font-head); color: var(--accent); opacity: .7; }
-.carousel-ui { display: flex; align-items: center; justify-content: center; gap: 1rem; margin-top: .75rem; }
+.carousel-ui { display: flex; align-items: center; justify-content: center; gap: 1rem; margin-top: .75rem; flex-wrap: wrap; }
 .dots { display: flex; gap: .4rem; }
 .dot-btn { width: 44px; height: 44px; background: transparent; border: 0; cursor: pointer; position: relative; }
 .dot-btn::after { content: ""; position: absolute; inset: 0; margin: auto; width: 10px; height: 10px; border-radius: 50%; background: var(--border); transition: width .25s, background .25s; }
@@ -233,6 +233,9 @@ body:has(.notfound) { background: var(--bg); }
   .caret { display: none; }
 }
 @media (max-width: 600px) {
+  .carousel-ui { gap: .5rem; }
+  .dots { gap: .1rem; }
+  .dot-btn { width: 26px; }
   .b2, .b3 { display: none; }
   .blob { filter: blur(60px); }
 }

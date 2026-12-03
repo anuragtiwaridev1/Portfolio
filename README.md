@@ -14,6 +14,7 @@ It has no database and nothing to install. It is built once into plain web files
 | `public/` | Pictures and other files: your photo, your resume, the small tab icon, the preview picture. |
 | `src/` | The look (colours, layout) and the behaviour (buttons, slider, form). You do not need to touch this. |
 | `build.js` | A small program that turns your content into the finished website. |
+| `resumes/` | Five ready one-page resumes (PDF and the LaTeX file each came from): general, Full Stack, Cloud/Network/Security, Python/Data and AI/ML. Send the one that fits the job you are applying for. |
 | `dist/` | **The finished website.** This is the folder that goes online. It is rebuilt every time you run the build. |
 
 ---
@@ -31,24 +32,23 @@ You need two free things on your computer:
 
 Open `data/content.json` in any text editor (Notepad or VS Code).
 
-Look for text that starts with **TODO**, **YOUR-** or **REPLACE_WITH**. Those are placeholders that must be replaced with your real information:
+Your projects, experience, skills and education are already filled in from your resumes. Please read them once and correct anything that is wrong. Look for text that starts with **YOUR-** or **REPLACE_WITH**. Those are placeholders that must be replaced:
 
-- `site.url`: the web address your site will have (you will know it after Step 4, then come back and fix it).
-- `hero.intro`: two lines about you.
-- `links`: your real GitHub and LinkedIn addresses.
-- `about`: a short story about you.
-- `projects`: for each project, fill in the problem, what you did, the tools, the hard part and the result.
-- `experience`: company names and dates.
-- `services.text`: what freelance work you take.
+- `site.url`: the web address your site will have (you will know it after Step 6, then come back and fix it).
+- `contact.formId`: the code from the contact form service (Step 3).
+- `projects` links: add a GitHub or live link for each project when you have one (the `links` list is empty for now).
+- The photo (Step 2).
 
 Take care to keep the quote marks and commas exactly as they are. If the file breaks, the build will tell you.
 
 Do not write your phone number or home address anywhere.
 
-## Step 2: Add your resume and photo
+## Step 2: Check your resume and add your photo
 
-1. Save your resume as a PDF named **resume.pdf** and put it in the `public` folder. Use one that has no phone number or home address. Once the file is there, the "Download Resume" buttons show up by themselves.
-2. Put your photo in the `public` folder. A small file is best, under 300 KB. If it is not called `photo.svg`, change the name next to `"photo"` in the content file. Also change the text next to `"photoAlt"` to describe the photo.
+1. The resume on the website is already in place (`public/resume.pdf`, the same as `resumes/Anurag_Tiwari_Resume.pdf`). It has your email, LinkedIn and GitHub but **no phone number and no home address**, on purpose.
+2. To change a resume, edit its `.tex` file in the `resumes` folder and make a new PDF from it (for example in Overleaf, which is free and needs no install). Then copy the new PDF over `public/resume.pdf` if it is the general one.
+3. The CGPA on the resumes and website says 9.01/10 (till 6th semester). Update it in `resumes/*.tex` and in `data/content.json` when you get new results.
+4. Put your photo in the `public` folder. A small file is best, under 300 KB. If it is not called `photo.svg`, change the name next to `"photo"` in the content file. Also change the text next to `"photoAlt"` to describe the photo.
 
 ## Step 3: Set up the contact form
 
