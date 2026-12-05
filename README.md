@@ -14,7 +14,7 @@ It has no database and nothing to install. It is built once into plain web files
 | `public/` | Pictures and other files: your photo, your resume, the small tab icon, the preview picture. |
 | `src/` | The look (colours, layout) and the behaviour (buttons, slider, form). You do not need to touch this. |
 | `build.js` | A small program that turns your content into the finished website. |
-| `resumes/` | Five ready one-page resumes (PDF and the LaTeX file each came from): general, Full Stack, Cloud/Network/Security, Python/Data and AI/ML. Send the one that fits the job you are applying for. |
+| `resumes/` | Six ready one-page resumes (PDF and the LaTeX file each came from): general, Full Stack, Cloud/Network/Security, Python/Data, AI/ML and QA Intern. Send the one that fits the job you are applying for. |
 | `dist/` | **The finished website.** This is the folder that goes online. It is rebuilt every time you run the build. |
 
 ---
